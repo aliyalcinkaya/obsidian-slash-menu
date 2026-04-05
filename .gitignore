@@ -1,0 +1,19 @@
+# Build output — distributed via GitHub releases, not committed
+main.js
+
+# Dependencies
+node_modules
+
+# Obsidian plugin data
+data.json
+
+# Editor / IDE
+.vscode
+*.iml
+.idea
+
+# Sourcemaps
+*.map
+
+# OS
+.DS_Store

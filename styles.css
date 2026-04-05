@@ -1,0 +1,63 @@
+.suggestion-container:has(.slash-menu-slash-item) {
+  max-height: none;
+}
+
+.slash-menu-slash-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text-normal);
+}
+
+.slash-menu-slash-icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.slash-menu-slash-icon svg {
+  display: block;
+}
+
+.slash-menu-slash-item:hover {
+  background: var(--background-modifier-hover);
+}
+
+.slash-menu-slash-item.is-active {
+  background: var(--background-modifier-hover);
+}
+
+.slash-menu-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.slash-menu-table th,
+.slash-menu-table td {
+  border: 1px solid var(--background-modifier-border);
+  padding: 8px 10px;
+}
+
+.slash-menu-table th {
+  position: sticky;
+  top: 0;
+  background: var(--background-secondary);
+  font-weight: 600;
+}
+
+.slash-menu-sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.slash-menu-sortable::after {
+  content: " \2195";
+  opacity: 0.5;
+}

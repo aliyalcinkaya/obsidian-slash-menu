@@ -1,0 +1,10 @@
+{
+  "id": "slash-menu",
+  "name": "Slash Menu",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Slash commands with icons for quick block insertion and clickable sortable tables.",
+  "author": "AYK",
+  "authorUrl": "https://github.com/aliyalcinkaya",
+  "isDesktopOnly": false
+}
