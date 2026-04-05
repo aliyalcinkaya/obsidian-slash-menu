@@ -6,5 +6,5 @@
   "description": "Slash commands with icons for quick block insertion and clickable sortable tables.",
   "author": "AYK",
   "authorUrl": "https://github.com/aliyalcinkaya",
-  "isDesktopOnly": false
+  "isDesktopOnly": true
 }
