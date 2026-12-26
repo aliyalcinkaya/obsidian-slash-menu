@@ -57,3 +57,7 @@ npm run build  # one-off build
 ## License
 
 [MIT](LICENSE)
+
+## Author
+
+Built by [Ali Yalcin Kaya](https://aliyalcinkaya.com) — founder of [Vendo](https://vendodata.com).
